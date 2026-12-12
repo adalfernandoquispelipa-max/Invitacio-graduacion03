@@ -1,0 +1,1866 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graduación de Licenciatura — Adal Fernando Quispe Lipa</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cinzel Decorative, Great Vibes, Playfair Display y Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;600;700;800&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            guindo: {
+              950: '#26030C',
+              900: '#4A0717',
+              800: '#6E0D25',
+              700: '#8F1331',
+            },
+            carmesi: {
+              600: '#B81D3A',
+              500: '#D92B4B',
+            },
+            oro: {
+              200: '#FFF3C4',
+              300: '#F7DF94',
+              400: '#E8C560',
+              500: '#D4AF37',
+              600: '#B08A22',
+              700: '#8C6A14',
+            },
+            bronce: {
+              500: '#B87D3B',
+              600: '#946128',
+            },
+            marfil: {
+              50: '#FBF2E1',
+              100: '#F7E9D0',
+              200: '#ECC6B8',
+            }
+          },
+          fontFamily: {
+            caligrafia: ['"Great Vibes"', 'cursive'],
+            gala: ['"Cinzel Decorative"', 'serif'],
+            ceremonial: ['"Cinzel"', 'serif'],
+            editorial: ['"Playfair Display"', 'serif'],
+            cuerpo: ['"Montserrat"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: #26030C;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: radial-gradient(circle at 50% 15%, #6E0D25 0%, #4A0717 48%, #26030C 100%);
+      color: #FBF2E1;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Tarjetas estilo cristal oscuro guindo translúcido con shimmer dorado */
+    .tarjeta-cristal-guindo {
+      background: linear-gradient(155deg, rgba(84, 10, 29, 0.86) 0%, rgba(56, 5, 18, 0.92) 55%, rgba(38, 3, 12, 0.95) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(212, 175, 55, 0.48);
+      box-shadow:
+        0 24px 60px rgba(15, 1, 5, 0.72),
+        0 0 28px rgba(217, 43, 75, 0.16),
+        inset 0 1px 1px rgba(247, 223, 148, 0.28);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Efecto shimmer metálico recorriendo el borde/superficie */
+    .tarjeta-cristal-guindo::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        115deg,
+        transparent 20%,
+        rgba(247, 223, 148, 0.08) 45%,
+        rgba(255, 243, 196, 0.16) 50%,
+        rgba(247, 223, 148, 0.08) 55%,
+        transparent 80%
+      );
+      transform: translateX(-100%);
+      animation: shimmerTarjeta 7s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes shimmerTarjeta {
+      0%, 45% {
+        transform: translateX(-100%);
+      }
+      75%, 100% {
+        transform: translateX(100%);
+      }
+    }
+
+    /* Doble marco interior dorado */
+    .marco-interior-gala {
+      border: 1px solid rgba(247, 223, 148, 0.32);
+      box-shadow: inset 0 0 24px rgba(212, 175, 55, 0.08);
+    }
+
+    /* Texto degradado dorado metálico brillante */
+    .texto-oro-brillante {
+      background: linear-gradient(135deg, #D4AF37 0%, #FFF3C4 32%, #F7DF9E 52%, #AA7C11 75%, #F7DF94 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: brilloTextoOro 5s linear infinite;
+    }
+
+    /* Nombre principal en letra en carta (cursiva caligráfica fluida) */
+    .nombre-graduado-carta {
+      font-family: 'Great Vibes', cursive;
+      text-transform: none;
+      font-size: clamp(2.8rem, 8.5vw, 4.85rem);
+      line-height: 1.15;
+      background: linear-gradient(135deg, #F9E29C 0%, #FFF5D6 35%, #F7DF9E 55%, #D4AF37 82%, #F9E29C 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 4px 18px rgba(42, 4, 12, 0.85)) drop-shadow(0 0 24px rgba(212, 175, 55, 0.32));
+      animation: brilloTextoOro 5.5s linear infinite;
+    }
+
+    /* Nombres de padres y padrinos en pan de oro luminoso */
+    .nombre-pan-oro {
+      background: linear-gradient(135deg, #F9E29C 0%, #FFF3C4 35%, #D4AF37 65%, #AA7C11 88%, #F7DF94 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 2px 8px rgba(38, 3, 12, 0.75));
+      animation: brilloTextoOro 6s linear infinite;
+    }
+
+    .filigrana-oro {
+      height: 1px;
+      width: 68%;
+      max-width: 210px;
+      margin: 0.45rem auto 0;
+      background: linear-gradient(90deg, transparent, rgba(247, 223, 148, 0.85), rgba(212, 175, 55, 0.95), rgba(247, 223, 148, 0.85), transparent);
+    }
+
+    @keyframes brilloTextoOro {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    /* Botones de gala con animación luminosa */
+    .btn-dorado-gala {
+      background: linear-gradient(135deg, #B08A22 0%, #F7DF94 48%, #D4AF37 75%, #946128 100%);
+      background-size: 200% auto;
+      color: #26030C;
+      border: 1.5px solid #FFF3C4;
+      box-shadow: 0 10px 30px rgba(212, 175, 55, 0.45), 0 0 20px rgba(247, 223, 148, 0.25);
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      animation: brilloTextoOro 4.5s linear infinite;
+    }
+
+    .btn-dorado-gala:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 16px 38px rgba(247, 223, 148, 0.65);
+    }
+
+    .btn-dorado-gala:active {
+      transform: scale(0.97);
+    }
+
+    .btn-carmesi-oro {
+      background: linear-gradient(135deg, #8F1331 0%, #D92B4B 50%, #6E0D25 100%);
+      border: 1.5px solid #F7DF94;
+      color: #FFF9F2;
+      box-shadow: 0 10px 28px rgba(217, 43, 75, 0.45), inset 0 1px 0 rgba(255, 243, 196, 0.45);
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .btn-carmesi-oro:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 14px 34px rgba(212, 175, 55, 0.42), inset 0 1px 0 rgba(255, 243, 196, 0.75);
+    }
+
+    /* =================================================================== */
+    /* ANIMACIONES DE OBJETOS SVG Y PORTADA                                */
+    /* =================================================================== */
+
+    @keyframes flotarBirrete {
+      0%, 100% {
+        transform: translateY(0px) rotate(-2.5deg);
+      }
+      50% {
+        transform: translateY(-16px) rotate(2.5deg);
+      }
+    }
+
+    @keyframes balanceoBorla {
+      0%, 100% {
+        transform: rotate(-6deg);
+      }
+      50% {
+        transform: rotate(8deg);
+      }
+    }
+
+    @keyframes pulsoAnilloLuz {
+      0%, 100% {
+        transform: scale(0.92);
+        opacity: 0.35;
+      }
+      50% {
+        transform: scale(1.12);
+        opacity: 0.85;
+      }
+    }
+
+    @keyframes rotarSuave {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes orbitarDiploma {
+      0%, 100% {
+        transform: translate(0px, 0px) rotate(-14deg);
+      }
+      50% {
+        transform: translate(10px, -16px) rotate(-4deg);
+      }
+    }
+
+    @keyframes mecerLaurelIzq {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-6deg); }
+    }
+
+    @keyframes mecerLaurelDer {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(6deg); }
+    }
+
+    @keyframes latidoPin {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+      }
+      40% {
+        transform: translateY(-7px) scale(1.08);
+      }
+      60% {
+        transform: translateY(-3px) scale(1.03);
+      }
+    }
+
+    @keyframes ondaPin {
+      0% {
+        transform: scale(0.6);
+        opacity: 0.9;
+      }
+      100% {
+        transform: scale(2.1);
+        opacity: 0;
+      }
+    }
+
+    @keyframes brilloEsquinero {
+      0%, 100% { opacity: 0.55; filter: drop-shadow(0 0 2px rgba(212,175,55,0.2)); }
+      50% { opacity: 1; filter: drop-shadow(0 0 8px rgba(247,223,148,0.85)); }
+    }
+
+    /* Lanzamiento 3D del birrete hacia arriba */
+    @keyframes lanzarBirrete3D {
+      0% {
+        transform: translateY(0) scale(1) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+        opacity: 1;
+      }
+      18% {
+        transform: translateY(28px) scale(0.92) rotateX(-18deg) rotateZ(-6deg);
+        opacity: 1;
+      }
+      60% {
+        transform: translateY(-45vh) scale(0.84) rotateX(360deg) rotateY(190deg) rotateZ(22deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-120vh) scale(0.38) rotateX(720deg) rotateY(360deg) rotateZ(45deg);
+        opacity: 0;
+      }
+    }
+
+    .birrete-flotando {
+      animation: flotarBirrete 3.5s ease-in-out infinite;
+      cursor: pointer;
+      transform-style: preserve-3d;
+    }
+
+    .birrete-lanzado {
+      animation: lanzarBirrete3D 1.35s cubic-bezier(0.22, 0.88, 0.32, 1) forwards !important;
+      pointer-events: none;
+    }
+
+    .borla-animada {
+      transform-origin: 150px 86px;
+      animation: balanceoBorla 2.6s ease-in-out infinite;
+    }
+
+    .borla-mini-animada {
+      transform-origin: 50px 28px;
+      animation: balanceoBorla 2.4s ease-in-out infinite;
+    }
+
+    .anillo-luz-1 {
+      animation: pulsoAnilloLuz 3.4s ease-in-out infinite;
+    }
+
+    .anillo-luz-2 {
+      animation: pulsoAnilloLuz 3.4s ease-in-out 1.7s infinite;
+    }
+
+    .diploma-orbitando {
+      animation: orbitarDiploma 4.2s ease-in-out infinite;
+    }
+
+    .laurel-izq {
+      transform-origin: 42px 54px;
+      animation: mecerLaurelIzq 3.8s ease-in-out infinite;
+    }
+
+    .laurel-der {
+      transform-origin: 138px 54px;
+      animation: mecerLaurelDer 3.8s ease-in-out infinite;
+    }
+
+    .estrella-giratoria {
+      animation: rotarSuave 14s linear infinite;
+    }
+
+    .pin-latiendo {
+      animation: latidoPin 2.2s ease-in-out infinite;
+    }
+
+    .onda-pin-animada {
+      transform-origin: 32px 50px;
+      animation: ondaPin 2.2s ease-out infinite;
+    }
+
+    .esquinero-pulsante {
+      animation: brilloEsquinero 3.6s ease-in-out infinite;
+    }
+
+    /* Animaciones de íconos temáticos de sección */
+    @keyframes latidoCorazon {
+      0%, 100% { transform: scale(1); }
+      15% { transform: scale(1.14); }
+      30% { transform: scale(1.02); }
+      45% { transform: scale(1.18); }
+      70% { transform: scale(1); }
+    }
+
+    @keyframes flotarPergamino {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-5px) rotate(2deg); }
+    }
+
+    @keyframes parpadeoLlama {
+      0%, 100% { transform: scale(1) rotate(-2deg); opacity: 0.95; }
+      35% { transform: scale(1.12, 0.94) rotate(3deg); opacity: 1; }
+      70% { transform: scale(0.95, 1.08) rotate(-3deg); opacity: 0.9; }
+    }
+
+    @keyframes balanceoCalendario {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(3deg); }
+    }
+
+    @keyframes barraEcualizador {
+      0%, 100% { transform: scaleY(0.3); }
+      50% { transform: scaleY(1); }
+    }
+
+    .corazon-latiendo {
+      transform-origin: 32px 32px;
+      animation: latidoCorazon 2.4s ease-in-out infinite;
+    }
+
+    .pergamino-flotando {
+      transform-origin: 32px 32px;
+      animation: flotarPergamino 3.2s ease-in-out infinite;
+    }
+
+    .llama-vela-animada {
+      transform-origin: 32px 15px;
+      animation: parpadeoLlama 1.4s ease-in-out infinite;
+    }
+
+    .calendario-balanceando {
+      transform-origin: 32px 10px;
+      animation: balanceoCalendario 3.4s ease-in-out infinite;
+    }
+
+    .eq-bar {
+      transform-origin: bottom;
+      animation: barraEcualizador 0.85s ease-in-out infinite;
+    }
+    .eq-bar-2 { animation-delay: 0.22s; }
+    .eq-bar-3 { animation-delay: 0.44s; }
+
+    /* Partículas al hacer clic o lanzar */
+    @keyframes estallidoElemento {
+      0% {
+        transform: translate(-50%, -50%) scale(0.4) rotate(0deg);
+        opacity: 1;
+      }
+      70% {
+        opacity: 1;
+      }
+      100% {
+        transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(1.1) rotate(var(--rot));
+        opacity: 0;
+      }
+    }
+
+    .objeto-estallido {
+      position: fixed;
+      pointer-events: none;
+      z-index: 75;
+      animation: estallidoElemento 1.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Aparición escalonada al hacer scroll */
+    .revelar {
+      opacity: 0;
+      transform: translateY(32px) scale(0.98);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .revelar.visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Divisor ornamental animado */
+    .divisor-gala {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+
+    .divisor-gala::before,
+    .divisor-gala::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      max-width: 120px;
+      background: linear-gradient(90deg, transparent, #F7DF94, #D4AF37, transparent);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-oro-500 selection:text-guindo-950">
+
+  <!-- ===================================================================== -->
+  <!-- REPRODUCTOR DE MÚSICA (Soporta "musica.flac" o "musica.mp3" en la     -->
+  <!-- misma carpeta que este archivo HTML)                                  -->
+  <!-- ===================================================================== -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="musica.flac" type="audio/flac" />
+    <source src="musica.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ===================================================================== -->
+  <!-- LIENZOS CANVAS: LLUVIA MULTICAPA DE ESTRELLAS Y CONFETI FESTIVO       -->
+  <!-- ===================================================================== -->
+  <canvas id="canvas-estrellas" class="fixed inset-0 w-full h-full pointer-events-none z-10"></canvas>
+  <canvas id="canvas-confeti" class="fixed inset-0 w-full h-full pointer-events-none z-[65]"></canvas>
+
+  <!-- ===================================================================== -->
+  <!-- 1. PORTADA INTERACTIVA CON LANZAMIENTO DE BIRRETE (SPLASH SCREEN)     -->
+  <!-- ===================================================================== -->
+  <section id="pantalla-bienvenida"
+    class="fixed inset-0 z-50 flex flex-col items-center justify-center px-5 py-6 text-center transition-all duration-1000 ease-in-out"
+    style="background: radial-gradient(circle at 50% 42%, #8F1331 0%, #4A0717 52%, #26030C 100%);">
+
+    <!-- Marcos dorados ornamentales de portada -->
+    <div class="pointer-events-none absolute inset-3 sm:inset-6 rounded-3xl border border-oro-500/40"></div>
+    <div class="pointer-events-none absolute inset-5 sm:inset-8 rounded-2xl border border-oro-300/20"></div>
+
+    <!-- Anillos de luz dorada pulsando detrás del birrete -->
+    <div class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 sm:w-96 sm:h-96 rounded-full border border-oro-300/30 bg-oro-500/10 blur-xl anillo-luz-1"></div>
+    <div class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 sm:w-[28rem] sm:h-[28rem] rounded-full border border-carmesi-500/30 bg-carmesi-500/10 blur-2xl anillo-luz-2"></div>
+
+    <!-- Contenido central de portada -->
+    <div id="contenido-portada" class="relative z-20 max-w-xl mx-auto flex flex-col items-center transition-all duration-700">
+      <p class="font-ceremonial text-[11px] sm:text-xs tracking-[0.26em] uppercase text-marfil-200 font-semibold mb-2">
+        Invitación de Graduación · Licenciatura
+      </p>
+
+      <div class="divisor-gala w-60 mb-3">
+        <span class="text-oro-300 text-sm inline-block estrella-giratoria">✦</span>
+      </div>
+
+      <h1 class="nombre-graduado-carta px-2">
+        Adal Fernando Quispe Lipa
+      </h1>
+
+      <!-- Contenedor Interactivo del Birrete + Diploma Orbitando -->
+      <div id="contenedor-birrete"
+        role="button"
+        tabindex="0"
+        aria-label="Toca el birrete para lanzarlo y entrar a la invitación"
+        class="relative my-3 sm:my-5 group select-none focus:outline-none">
+
+        <!-- Pequeño diploma enrollado orbitando suavemente a la derecha -->
+        <div class="diploma-orbitando pointer-events-none absolute -right-2 sm:-right-6 top-3 z-20 w-16 h-16 sm:w-20 sm:h-20 drop-shadow-[0_8px_16px_rgba(0,0,0,0.55)]">
+          <svg viewBox="0 0 80 80" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="pergaminoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFFDF9"/>
+                <stop offset="60%" stop-color="#F5E8D7"/>
+                <stop offset="100%" stop-color="#DFC7A7"/>
+              </linearGradient>
+              <linearGradient id="cintaGuindo" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#6E0D25"/>
+                <stop offset="50%" stop-color="#D92B4B"/>
+                <stop offset="100%" stop-color="#4A0717"/>
+              </linearGradient>
+            </defs>
+            <g transform="rotate(-28 40 40)">
+              <rect x="14" y="31" width="52" height="16" rx="7" fill="url(#pergaminoGrad)" stroke="#D4AF37" stroke-width="1.4"/>
+              <ellipse cx="16" cy="39" rx="3.5" ry="7.5" fill="#DFC7A7" stroke="#B08A22" stroke-width="1"/>
+              <ellipse cx="64" cy="39" rx="3.5" ry="7.5" fill="#FFFDF9" stroke="#B08A22" stroke-width="1"/>
+              <!-- Cinta guindo y sello dorado -->
+              <rect x="35" y="30" width="9" height="18" rx="1.5" fill="url(#cintaGuindo)"/>
+              <path d="M36 48 L31 60 L37 56 L40 61 L40 48 Z" fill="url(#cintaGuindo)"/>
+              <path d="M44 48 L49 60 L43 56 L40 61 L40 48 Z" fill="url(#cintaGuindo)"/>
+              <circle cx="39.5" cy="39" r="5.5" fill="#F7DF94" stroke="#8C6A14" stroke-width="1.2"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Birrete Principal Interactivo en Guindo, Carmesí y Oro -->
+        <div id="birrete-elemento" class="birrete-flotando w-48 h-48 sm:w-60 sm:h-60 mx-auto relative flex items-center justify-center drop-shadow-[0_18px_28px_rgba(0,0,0,0.65)] transition-transform duration-300 group-hover:scale-105">
+          <svg viewBox="0 0 300 240" class="w-full h-full overflow-visible" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="birreteTapaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#B81D3A"/>
+                <stop offset="50%" stop-color="#6E0D25"/>
+                <stop offset="100%" stop-color="#380411"/>
+              </linearGradient>
+              <linearGradient id="birreteBaseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#380411"/>
+                <stop offset="50%" stop-color="#8F1331"/>
+                <stop offset="100%" stop-color="#380411"/>
+              </linearGradient>
+              <linearGradient id="oroBirreteGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF3C4"/>
+                <stop offset="45%" stop-color="#F7DF94"/>
+                <stop offset="80%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#8C6A14"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Estrellas decorativas alrededor del birrete -->
+            <g fill="#FFF3C4">
+              <path d="M42 56 L45 64 L53 67 L45 70 L42 78 L39 70 L31 67 L39 64 Z" opacity="0.9"/>
+              <path d="M258 48 L260.5 54.5 L267 57 L260.5 59.5 L258 66 L255.5 59.5 L249 57 L255.5 54.5 Z" opacity="0.85"/>
+              <circle cx="55" cy="148" r="3" opacity="0.75"/>
+              <circle cx="246" cy="144" r="3.5" opacity="0.8"/>
+            </g>
+
+            <!-- Copa inferior del birrete -->
+            <path d="M88 104 L88 148 C88 172, 212 172, 212 148 L212 104 Z"
+                  fill="url(#birreteBaseGrad)"
+                  stroke="url(#oroBirreteGrad)"
+                  stroke-width="2.5"/>
+
+            <!-- Banda dorada ornamental en la base -->
+            <path d="M88 134 C88 156, 212 156, 212 134"
+                  fill="none"
+                  stroke="url(#oroBirreteGrad)"
+                  stroke-width="3"/>
+
+            <!-- Tablero romboidal superior -->
+            <polygon points="150,34 276,86 150,138 24,86"
+                     fill="url(#birreteTapaGrad)"
+                     stroke="url(#oroBirreteGrad)"
+                     stroke-width="3.2"
+                     stroke-linejoin="round"/>
+
+            <!-- Filete interior dorado -->
+            <polygon points="150,43 260,86 150,129 40,86"
+                     fill="none"
+                     stroke="rgba(255, 243, 196, 0.45)"
+                     stroke-width="1.2"/>
+
+            <!-- Borla dorada animada -->
+            <g class="borla-animada">
+              <path d="M150 86 Q 198 96, 224 118 L 226 164"
+                    fill="none"
+                    stroke="url(#oroBirreteGrad)"
+                    stroke-width="4"
+                    stroke-linecap="round"/>
+              <rect x="220" y="158" width="12" height="8" rx="3" fill="#B81D3A" stroke="#FFF3C4" stroke-width="1.2"/>
+              <path d="M221 166 L217 194 M224 166 L223 196 M227 166 L228 196 M230 166 L234 194"
+                    stroke="url(#oroBirreteGrad)"
+                    stroke-width="2.4"
+                    stroke-linecap="round"/>
+            </g>
+
+            <!-- Botón central dorado -->
+            <circle cx="150" cy="86" r="8" fill="url(#oroBirreteGrad)" stroke="#4A0717" stroke-width="2"/>
+            <circle cx="150" cy="86" r="3" fill="#FFFDF9"/>
+          </svg>
+        </div>
+      </div>
+
+      <p class="text-xs sm:text-sm text-marfil-100 font-medium tracking-wide max-w-xs sm:max-w-sm mb-5">
+        Toca el birrete para lanzarlo al cielo y abrir tu invitación
+      </p>
+
+      <button id="btn-lanzar-birrete"
+        type="button"
+        class="btn-dorado-gala rounded-full px-7 py-3.5 font-ceremonial font-extrabold text-xs sm:text-sm tracking-[0.16em] uppercase flex items-center gap-2.5 cursor-pointer">
+        <span>🎓</span>
+        <span>Lanzar Birrete y Entrar</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 2. PÁGINA PRINCIPAL DE LA INVITACIÓN                                  -->
+  <!-- ===================================================================== -->
+  <main id="invitacion-principal"
+    class="relative z-20 min-h-screen opacity-0 pointer-events-none transition-opacity duration-1000 pb-24">
+
+    <!-- Barra Superior Flotante con Controles Interactivos -->
+    <header class="sticky top-0 z-40 px-3 sm:px-6 py-2.5 bg-guindo-950/85 backdrop-blur-md border-b border-oro-500/35 shadow-lg">
+      <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="font-caligrafia text-2xl sm:text-3xl texto-oro-brillante">Adal Fernando</span>
+          <span class="hidden sm:inline-block text-[10px] font-ceremonial tracking-[0.2em] uppercase text-marfil-200 border-l border-oro-500/40 pl-2">
+            Licenciatura
+          </span>
+        </div>
+
+        <div class="flex items-center gap-1.5 sm:gap-2.5">
+          <!-- Botón 1: Repetir lanzamiento -->
+          <button id="btn-repetir-lanzamiento"
+            type="button"
+            class="rounded-full px-3 py-1.5 text-[11px] sm:text-xs font-medium text-marfil-50 bg-guindo-800/90 hover:bg-carmesi-600 border border-oro-500/45 transition flex items-center gap-1 cursor-pointer shadow">
+            <span>🎓</span>
+            <span class="hidden sm:inline">Repetir lanzamiento</span>
+            <span class="sm:hidden">Birrete</span>
+          </button>
+
+          <!-- Botón 2: Lanzar estrellas ✨ -->
+          <button id="btn-lanzar-estrellas"
+            type="button"
+            class="rounded-full px-3 py-1.5 text-[11px] sm:text-xs font-semibold text-guindo-950 bg-gradient-to-r from-oro-300 to-oro-500 hover:brightness-110 border border-oro-200 transition flex items-center gap-1 cursor-pointer shadow">
+            <span>Lanzar estrellas ✨</span>
+          </button>
+
+          <!-- Botón 3: Música MP3 -->
+          <button id="btn-musica"
+            type="button"
+            aria-pressed="false"
+            class="rounded-full px-3 py-1.5 text-[11px] sm:text-xs font-medium text-oro-300 bg-guindo-900/95 hover:bg-guindo-800 border border-oro-500/50 transition flex items-center gap-1.5 cursor-pointer shadow">
+            <span id="icono-musica">🎵</span>
+            <span id="texto-musica">Música</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Botón Flotante Inferior Derecho para Música MP3 -->
+    <div class="fixed bottom-5 right-5 z-40">
+      <button id="btn-musica-flotante"
+        type="button"
+        aria-label="Reproducir o pausar música MP3"
+        aria-pressed="false"
+        class="group flex items-center gap-2.5 rounded-full pl-3.5 pr-4 py-3 bg-gradient-to-br from-guindo-800 via-guindo-900 to-guindo-950 text-oro-200 border-2 border-oro-400/80 shadow-[0_12px_30px_rgba(0,0,0,0.75),0_0_20px_rgba(212,175,55,0.28)] hover:scale-105 active:scale-95 transition-all cursor-pointer">
+        <span id="icono-flotante-nota" class="text-lg leading-none">🎵</span>
+        <span id="ecualizador-flotante" class="hidden items-end gap-0.5 h-3.5" aria-hidden="true">
+          <span class="w-0.5 h-full bg-oro-300 rounded-full eq-bar"></span>
+          <span class="w-0.5 h-full bg-oro-200 rounded-full eq-bar eq-bar-2"></span>
+          <span class="w-0.5 h-full bg-oro-400 rounded-full eq-bar eq-bar-3"></span>
+        </span>
+        <span id="texto-musica-flotante" class="font-ceremonial text-[11px] font-bold tracking-[0.14em] uppercase text-marfil-50">
+          Música
+        </span>
+      </button>
+    </div>
+
+    <!-- Contenedor Principal de Tarjetas de Gala -->
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 space-y-9 sm:space-y-12 relative">
+
+      <!-- Decoración flotante lateral sutil en pantallas medianas/grandes -->
+      <div class="pointer-events-none hidden md:block absolute -left-8 top-48 opacity-75 birrete-flotando">
+        <svg class="w-14 h-14" viewBox="0 0 100 80" fill="none">
+          <polygon points="50,12 92,28 50,44 8,28" fill="#B81D3A" stroke="#F7DF94" stroke-width="2"/>
+          <path d="M26 36V50C26 57 74 57 74 50V36" fill="#6E0D25" stroke="#D4AF37" stroke-width="1.5"/>
+          <path d="M50 28L76 38L77 52" stroke="#F7DF94" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="pointer-events-none hidden md:block absolute -right-8 top-[38rem] opacity-75 diploma-orbitando">
+        <svg class="w-14 h-14" viewBox="0 0 100 80" fill="none">
+          <polygon points="50,12 92,28 50,44 8,28" fill="#8F1331" stroke="#F7DF94" stroke-width="2"/>
+          <path d="M26 36V50C26 57 74 57 74 50V36" fill="#4A0717" stroke="#D4AF37" stroke-width="1.5"/>
+          <path d="M50 28L76 38L77 52" stroke="#F7DF94" stroke-width="2"/>
+        </svg>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- TARJETA 1: EMBLEMA ANIMADO, LICENCIATURA Y GRADUADO               -->
+      <!-- ================================================================= -->
+      <article class="tarjeta-cristal-guindo rounded-3xl p-2.5 sm:p-4 revelar">
+        <div class="marco-interior-gala rounded-2xl px-5 py-10 sm:px-12 sm:py-14 text-center relative">
+
+          <!-- Esquineros ornamentales animados en oro -->
+          <svg class="w-12 h-12 sm:w-16 sm:h-16 text-oro-300 absolute top-2.5 left-2.5 esquinero-pulsante" viewBox="0 0 64 64" fill="none">
+            <path d="M4 60V16C4 9.37258 9.37258 4 16 4H60" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M12 52V20C12 15.5817 15.5817 12 20 12H52" stroke="#D92B4B" stroke-width="1"/>
+            <circle cx="16" cy="16" r="2.8" fill="currentColor"/>
+          </svg>
+          <svg class="w-12 h-12 sm:w-16 sm:h-16 text-oro-300 absolute top-2.5 right-2.5 rotate-90 esquinero-pulsante" viewBox="0 0 64 64" fill="none">
+            <path d="M4 60V16C4 9.37258 9.37258 4 16 4H60" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M12 52V20C12 15.5817 15.5817 12 20 12H52" stroke="#D92B4B" stroke-width="1"/>
+            <circle cx="16" cy="16" r="2.8" fill="currentColor"/>
+          </svg>
+          <svg class="w-12 h-12 sm:w-16 sm:h-16 text-oro-300 absolute bottom-2.5 left-2.5 -rotate-90 esquinero-pulsante" viewBox="0 0 64 64" fill="none">
+            <path d="M4 60V16C4 9.37258 9.37258 4 16 4H60" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M12 52V20C12 15.5817 15.5817 12 20 12H52" stroke="#D92B4B" stroke-width="1"/>
+            <circle cx="16" cy="16" r="2.8" fill="currentColor"/>
+          </svg>
+          <svg class="w-12 h-12 sm:w-16 sm:h-16 text-oro-300 absolute bottom-2.5 right-2.5 rotate-180 esquinero-pulsante" viewBox="0 0 64 64" fill="none">
+            <path d="M4 60V16C4 9.37258 9.37258 4 16 4H60" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M12 52V20C12 15.5817 15.5817 12 20 12H52" stroke="#D92B4B" stroke-width="1"/>
+            <circle cx="16" cy="16" r="2.8" fill="currentColor"/>
+          </svg>
+
+          <!-- Emblema SVG Superior Animado: Birrete + Diploma con Sello + Ramas de Laurel -->
+          <div class="mx-auto w-44 h-28 sm:w-52 sm:h-32 mb-3 flex items-center justify-center">
+            <svg viewBox="0 0 180 110" class="w-full h-full drop-shadow-[0_8px_18px_rgba(0,0,0,0.6)]" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="oroEmblema" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFF3C4"/>
+                  <stop offset="50%" stop-color="#D4AF37"/>
+                  <stop offset="100%" stop-color="#946128"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Rama de Laurel Izquierda (meciendo) -->
+              <g class="laurel-izq" fill="url(#oroEmblema)">
+                <path d="M46 88 C26 76, 20 50, 32 26" fill="none" stroke="url(#oroEmblema)" stroke-width="2" stroke-linecap="round"/>
+                <ellipse cx="26" cy="70" rx="7" ry="3.2" transform="rotate(-35 26 70)"/>
+                <ellipse cx="21" cy="56" rx="7.5" ry="3.2" transform="rotate(-15 21 56)"/>
+                <ellipse cx="22" cy="41" rx="7.5" ry="3.2" transform="rotate(12 22 41)"/>
+                <ellipse cx="28" cy="28" rx="6.5" ry="3" transform="rotate(35 28 28)"/>
+                <ellipse cx="36" cy="64" rx="6" ry="2.8" transform="rotate(-65 36 64)"/>
+                <ellipse cx="33" cy="48" rx="6" ry="2.8" transform="rotate(-40 33 48)"/>
+              </g>
+
+              <!-- Rama de Laurel Derecha (meciendo) -->
+              <g class="laurel-der" fill="url(#oroEmblema)">
+                <path d="M134 88 C154 76, 160 50, 148 26" fill="none" stroke="url(#oroEmblema)" stroke-width="2" stroke-linecap="round"/>
+                <ellipse cx="154" cy="70" rx="7" ry="3.2" transform="rotate(35 154 70)"/>
+                <ellipse cx="159" cy="56" rx="7.5" ry="3.2" transform="rotate(15 159 56)"/>
+                <ellipse cx="158" cy="41" rx="7.5" ry="3.2" transform="rotate(-12 158 41)"/>
+                <ellipse cx="152" cy="28" rx="6.5" ry="3" transform="rotate(-35 152 28)"/>
+                <ellipse cx="144" cy="64" rx="6" ry="2.8" transform="rotate(65 144 64)"/>
+                <ellipse cx="147" cy="48" rx="6" ry="2.8" transform="rotate(40 147 48)"/>
+              </g>
+
+              <!-- Birrete central flotante -->
+              <g transform="translate(40, 2)">
+                <path d="M30 35 L30 49 C30 56, 70 56, 70 49 L70 35 Z" fill="#8F1331" stroke="#F7DF94" stroke-width="1.2"/>
+                <polygon points="50,12 90,28 50,44 10,28" fill="#B81D3A" stroke="url(#oroEmblema)" stroke-width="1.8"/>
+                <g class="borla-mini-animada">
+                  <path d="M50 28 Q 66 32, 76 40 L 77 53" fill="none" stroke="#FFF3C4" stroke-width="1.8" stroke-linecap="round"/>
+                  <circle cx="77" cy="55" r="2.6" fill="#F7DF94"/>
+                </g>
+                <circle cx="50" cy="28" r="3" fill="#FFF3C4"/>
+              </g>
+
+              <!-- Diploma con sello dorado debajo del birrete -->
+              <g transform="translate(54, 66)">
+                <rect x="0" y="4" width="72" height="16" rx="7" fill="#FFF9F2" stroke="#D4AF37" stroke-width="1.3"/>
+                <rect x="31" y="3" width="10" height="18" rx="1.5" fill="#B81D3A"/>
+                <path d="M32 21 L27 32 L34 28 L36 33 L36 21 Z" fill="#B81D3A"/>
+                <path d="M40 21 L45 32 L38 28 L36 33 L36 21 Z" fill="#B81D3A"/>
+                <circle cx="36" cy="12" r="5.5" fill="url(#oroEmblema)" stroke="#4A0717" stroke-width="1"/>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Etiqueta Superior Única: Graduación de Licenciatura -->
+          <span class="inline-block px-5 py-1.5 rounded-full bg-gradient-to-r from-guindo-900 via-carmesi-600 to-guindo-900 text-oro-200 font-ceremonial font-bold text-xs sm:text-sm tracking-[0.24em] uppercase border border-oro-400/60 shadow-md mb-4">
+            Graduación de Licenciatura
+          </span>
+
+          <!-- Texto ceremonial sin repeticiones -->
+          <p class="font-editorial italic text-base sm:text-lg text-marfil-100/95 max-w-xl mx-auto leading-relaxed mb-7">
+            “Con inmensa alegría y gratitud, tengo el honor de invitarle a celebrar la culminación de mis estudios profesionales y la obtención del grado de <span class="text-oro-300 font-semibold not-italic">Licenciatura</span>.”
+          </p>
+
+          <!-- Nombre del Graduado (Protagonista) -->
+          <!-- Etiqueta Superior: Graduación de Licenciatura -->
+          <span class="inline-block px-5 py-1.5 rounded-full bg-gradient-to-r from-guindo-900 via-carmesi-600 to-guindo-900 text-oro-200 font-ceremonial font-bold text-xs sm:text-sm tracking-[0.24em] uppercase border border-oro-400/60 shadow-md mb-4">
+            Graduación de Licenciatura
+          </span>
+
+          <!-- Texto ceremonial harmonizado en marfil champán -->
+          <p class="font-editorial italic text-base sm:text-lg text-marfil-50 max-w-xl mx-auto leading-relaxed mb-7">
+            “Con inmensa alegría y gratitud, tengo el honor de invitarle a celebrar la culminación de mis estudios profesionales y la obtención de mi título académico.”
+          </p>
+
+          <!-- Nombre del Graduado en Letra en Carta (Cursiva Caligráfica) -->
+          <div class="py-7 px-3 sm:px-6 rounded-2xl bg-gradient-to-b from-guindo-950/70 via-guindo-900/55 to-guindo-950/70 border border-oro-400/50 shadow-inner mb-6">
+            <p class="font-ceremonial text-[11px] sm:text-xs tracking-[0.28em] uppercase text-marfil-200 font-semibold mb-2">
+              Graduado
+            </p>
+            <h1 class="nombre-graduado-carta py-1">
+              Adal Fernando Quispe Lipa
+            </h1>
+            <div class="filigrana-oro mt-2"></div>
+          </div>
+
+          <!-- Cinta Ceremonial con el Título Completo (Única mención, sin repeticiones) -->
+          <div class="max-w-xl mx-auto px-5 py-3.5 rounded-2xl bg-gradient-to-r from-guindo-950 via-carmesi-600/45 to-guindo-950 border border-oro-400/70 shadow-lg">
+            <p class="font-ceremonial font-bold text-xs sm:text-sm md:text-base tracking-[0.12em] uppercase text-[#FDF0D5] leading-snug">
+              ✦ Licenciatura en Educación Primaria Comunitaria Vocacional ✦
+            </p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- Separador Animado entre Secciones -->
+      <div class="divisor-gala py-1">
+        <span class="text-oro-400 text-xs">✧</span>
+        <span class="text-oro-300 text-lg inline-block estrella-giratoria">✦</span>
+        <span class="text-oro-400 text-xs">✧</span>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- TARJETA 2: MIS PADRES Y MIS PADRINOS                              -->
+      <!-- ================================================================= -->
+      <article class="tarjeta-cristal-guindo rounded-3xl p-2.5 sm:p-4 revelar">
+        <div class="marco-interior-gala rounded-2xl px-5 py-9 sm:px-10 sm:py-12 text-center">
+
+          <!-- Mis Padres con Ícono SVG Animado de Corazón Dorado y Laureles -->
+          <div class="mb-9">
+            <div class="mx-auto w-16 h-16 mb-2 flex items-center justify-center">
+              <svg viewBox="0 0 64 64" class="w-full h-full drop-shadow-[0_4px_10px_rgba(0,0,0,0.5)]" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="oroCorazon" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFF3C4"/>
+                    <stop offset="50%" stop-color="#F7DF94"/>
+                    <stop offset="100%" stop-color="#B08A22"/>
+                  </linearGradient>
+                </defs>
+                <!-- Anillo de luz suave -->
+                <circle cx="32" cy="32" r="24" fill="none" stroke="#F7DF94" stroke-width="1" stroke-dasharray="3 3" opacity="0.55"/>
+                <!-- Corazón dorado latiendo -->
+                <path class="corazon-latiendo"
+                      d="M32 47 C32 47 14 35.5 14 23.5 C14 17.8 18.4 14 23.6 14 C27.2 14 30.3 16 32 18.8 C33.7 16 36.8 14 40.4 14 C45.6 14 50 17.8 50 23.5 C50 35.5 32 47 32 47 Z"
+                      fill="url(#oroCorazon)"
+                      stroke="#4A0717"
+                      stroke-width="1.4"/>
+              </svg>
+            </div>
+
+            <p class="font-gala text-lg sm:text-2xl font-bold tracking-wider uppercase texto-oro-brillante mb-1.5">
+              Mis Padres
+            </p>
+            <p class="font-editorial italic text-sm sm:text-base text-marfil-200 mb-6">
+              Con la bendición y el amor incondicional de quienes guiaron mis pasos
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 max-w-xl mx-auto">
+              <!-- Padre -->
+              <div class="rounded-2xl p-5 bg-guindo-950/65 border border-oro-400/50 shadow-lg hover:border-oro-300 transition">
+                <span class="inline-block text-[11px] font-ceremonial font-bold tracking-[0.22em] uppercase text-marfil-200 mb-1.5">
+                  Padre
+                </span>
+                <p class="font-editorial font-bold text-lg sm:text-xl nombre-pan-oro">
+                  Roberto Quispe Gutiérrez
+                </p>
+                <div class="filigrana-oro"></div>
+              </div>
+
+              <!-- Madre -->
+              <div class="rounded-2xl p-5 bg-guindo-950/65 border border-oro-400/50 shadow-lg hover:border-oro-300 transition">
+                <span class="inline-block text-[11px] font-ceremonial font-bold tracking-[0.22em] uppercase text-marfil-200 mb-1.5">
+                  Madre
+                </span>
+                <p class="font-editorial font-bold text-lg sm:text-xl nombre-pan-oro">
+                  María Lola Lipa Chávez
+                </p>
+                <div class="filigrana-oro"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="divisor-gala my-8">
+            <span class="text-oro-300 text-base inline-block estrella-giratoria">❖</span>
+          </div>
+
+          <!-- Mis Padrinos -->
+          <div>
+            <p class="font-gala text-lg sm:text-2xl font-bold tracking-wider uppercase texto-oro-brillante mb-1.5">
+              Mis Padrinos
+            </p>
+            <p class="font-editorial italic text-sm sm:text-base text-marfil-200 mb-6">
+              Acompañado por el cariño y apoyo de mis padrinos
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 max-w-xl mx-auto">
+              <!-- Padrinos de Colación de Grado con Pergamino SVG Animado -->
+              <div class="rounded-2xl p-5 bg-gradient-to-b from-carmesi-600/25 to-guindo-950/75 border border-oro-400/55 shadow-lg flex flex-col justify-center">
+                <div class="w-16 h-16 mx-auto mb-2 flex items-center justify-center">
+                  <svg viewBox="0 0 64 64" class="w-full h-full drop-shadow-[0_4px_10px_rgba(0,0,0,0.55)]" xmlns="http://www.w3.org/2000/svg">
+                    <g class="pergamino-flotando">
+                      <!-- Cuerpo del pergamino -->
+                      <rect x="14" y="14" width="36" height="36" rx="4" fill="#FBF2E1" stroke="#D4AF37" stroke-width="1.6"/>
+                      <!-- Rollos superior e inferior -->
+                      <rect x="11" y="11" width="42" height="6" rx="3" fill="#F7DF94" stroke="#8C6A14" stroke-width="1.2"/>
+                      <rect x="11" y="47" width="42" height="6" rx="3" fill="#F7DF94" stroke="#8C6A14" stroke-width="1.2"/>
+                      <!-- Líneas caligráficas -->
+                      <line x1="20" y1="24" x2="44" y2="24" stroke="#8F1331" stroke-width="1.5" stroke-linecap="round"/>
+                      <line x1="20" y1="30" x2="40" y2="30" stroke="#B08A22" stroke-width="1.4" stroke-linecap="round"/>
+                      <line x1="20" y1="36" x2="34" y2="36" stroke="#B08A22" stroke-width="1.4" stroke-linecap="round"/>
+                      <!-- Sello lacre carmesí y oro -->
+                      <circle cx="42" cy="39" r="5" fill="#B81D3A" stroke="#F7DF94" stroke-width="1.3"/>
+                      <path d="M40 43 L38 49 L42 47 L46 49 L44 43 Z" fill="#B81D3A"/>
+                    </g>
+                  </svg>
+                </div>
+                <span class="text-[11px] font-ceremonial font-bold tracking-[0.16em] uppercase text-marfil-200 mb-2">
+                  Padrinos de Colación de Grado
+                </span>
+                <p class="font-editorial font-bold text-base sm:text-lg nombre-pan-oro leading-snug">
+                  Freddy Quispe Gutiérrez
+                </p>
+                <span class="font-caligrafia text-2xl text-oro-300 my-0.5">&amp;</span>
+                <p class="font-editorial font-bold text-base sm:text-lg nombre-pan-oro leading-snug">
+                  Celia Quino Gutiérrez
+                </p>
+                <div class="filigrana-oro"></div>
+              </div>
+
+              <!-- Padrinos de Torta con Torta SVG Animada (llama parpadeante) -->
+              <div class="rounded-2xl p-5 bg-gradient-to-b from-carmesi-600/25 to-guindo-950/75 border border-oro-400/55 shadow-lg flex flex-col justify-center">
+                <div class="w-16 h-16 mx-auto mb-2 flex items-center justify-center">
+                  <svg viewBox="0 0 64 64" class="w-full h-full drop-shadow-[0_4px_10px_rgba(0,0,0,0.55)]" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Llama de vela animada -->
+                    <path class="llama-vela-animada"
+                          d="M32 7 C35 11, 35.5 14.5, 32 16.5 C28.5 14.5, 29 11, 32 7 Z"
+                          fill="#FFF3C4"
+                          stroke="#F7DF94"
+                          stroke-width="0.9"/>
+                    <!-- Vela dorada -->
+                    <rect x="30.2" y="16.5" width="3.6" height="8.5" rx="1.2" fill="#F7DF94" stroke="#8C6A14" stroke-width="0.9"/>
+                    <!-- Piso superior de la torta -->
+                    <rect x="20" y="25" width="24" height="11" rx="3" fill="#B81D3A" stroke="#F7DF94" stroke-width="1.3"/>
+                    <path d="M20 28 Q24 32 28 28 Q32 32 36 28 Q40 32 44 28" fill="none" stroke="#FBF2E1" stroke-width="1.8" stroke-linecap="round"/>
+                    <!-- Piso inferior de la torta -->
+                    <rect x="13" y="36" width="38" height="14" rx="3.5" fill="#6E0D25" stroke="#D4AF37" stroke-width="1.4"/>
+                    <path d="M13 40 Q18 44 23 40 Q28 44 33 40 Q38 44 43 40 Q47 44 51 40" fill="none" stroke="#F7DF94" stroke-width="1.8" stroke-linecap="round"/>
+                    <!-- Bandeja dorada -->
+                    <rect x="9" y="50" width="46" height="3.5" rx="1.75" fill="#F7DF94"/>
+                  </svg>
+                </div>
+                <span class="text-[11px] font-ceremonial font-bold tracking-[0.16em] uppercase text-marfil-200 mb-2">
+                  Padrinos de Torta
+                </span>
+                <p class="font-editorial font-bold text-base sm:text-lg nombre-pan-oro leading-snug">
+                  Luis Gerardo Choque Nina
+                </p>
+                <span class="font-caligrafia text-2xl text-oro-300 my-0.5">&amp;</span>
+                <p class="font-editorial font-bold text-base sm:text-lg nombre-pan-oro leading-snug">
+                  Meliza Lipa Chávez
+                </p>
+                <div class="filigrana-oro"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- Separador Animado entre Secciones -->
+      <div class="divisor-gala py-1">
+        <span class="text-oro-400 text-xs">✧</span>
+        <span class="text-oro-300 text-lg inline-block estrella-giratoria">✦</span>
+        <span class="text-oro-400 text-xs">✧</span>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- TARJETA 3: FECHA DEL EVENTO (SOLO FECHA Y DÍAS RESTANTES)         -->
+      <!-- ================================================================= -->
+      <article class="tarjeta-cristal-guindo rounded-3xl p-2.5 sm:p-4 revelar">
+        <div class="marco-interior-gala rounded-2xl px-5 py-9 sm:px-10 sm:py-12 text-center">
+
+          <!-- Ícono SVG Animado de Calendario Dorado Balanceándose -->
+          <div class="mx-auto w-16 h-16 mb-2 flex items-center justify-center">
+            <svg viewBox="0 0 64 64" class="w-full h-full drop-shadow-[0_4px_10px_rgba(0,0,0,0.55)]" xmlns="http://www.w3.org/2000/svg">
+              <g class="calendario-balanceando">
+                <rect x="12" y="14" width="40" height="38" rx="6" fill="#4A0717" stroke="#F7DF94" stroke-width="1.8"/>
+                <path d="M12 20 C12 16.7 14.7 14 18 14 H46 C49.3 14 52 16.7 52 20 V26 H12 Z" fill="#B81D3A"/>
+                <!-- Anillas -->
+                <rect x="21" y="9" width="4" height="9" rx="2" fill="#FFF3C4" stroke="#8C6A14" stroke-width="1"/>
+                <rect x="39" y="9" width="4" height="9" rx="2" fill="#FFF3C4" stroke="#8C6A14" stroke-width="1"/>
+                <!-- Estrella central -->
+                <path d="M32 31 L34.2 36.2 L39.8 36.8 L35.5 40.5 L36.8 46 L32 43 L27.2 46 L28.5 40.5 L24.2 36.8 L29.8 36.2 Z" fill="#F7DF94"/>
+              </g>
+            </svg>
+          </div>
+
+          <p class="font-gala text-lg sm:text-2xl font-bold tracking-wider uppercase texto-oro-brillante mb-1.5">
+            Fecha del Festejo
+          </p>
+          <p class="font-editorial italic text-sm sm:text-base text-marfil-200 mb-7">
+            Reserva este día especial para celebrar juntos
+          </p>
+
+          <!-- Calendario Decorativo de Gala -->
+          <div class="max-w-xs mx-auto rounded-2xl overflow-hidden border-2 border-oro-400 shadow-[0_14px_35px_rgba(0,0,0,0.6)] bg-guindo-950/85 mb-7">
+            <div class="bg-gradient-to-r from-guindo-900 via-carmesi-600 to-guindo-900 py-2.5 px-4 border-b border-oro-400/70">
+              <span class="font-ceremonial text-xs sm:text-sm font-bold tracking-[0.26em] uppercase text-oro-200">
+                Diciembre · 2026
+              </span>
+            </div>
+            <div class="py-6 px-4">
+              <p class="font-ceremonial text-sm sm:text-base font-bold uppercase tracking-[0.24em] text-oro-300">
+                Lunes
+              </p>
+              <p class="font-gala text-6xl sm:text-7xl font-black texto-oro-brillante my-1.5 leading-none">
+                21
+              </p>
+              <p class="font-editorial font-semibold text-lg sm:text-xl text-marfil-50 mt-1">
+                Lunes 21 de Diciembre
+              </p>
+            </div>
+          </div>
+
+          <!-- Contador Regresivo ÚNICAMENTE en Días Restantes -->
+          <div class="mb-7">
+            <div class="inline-flex flex-col items-center justify-center rounded-2xl px-7 py-4 bg-gradient-to-r from-guindo-950 via-guindo-900 to-guindo-950 border border-oro-400/70 shadow-lg">
+              <span id="texto-dias-restantes" class="font-ceremonial text-lg sm:text-2xl font-bold texto-oro-brillante tracking-wide">
+                Calculando días...
+              </span>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-marfil-200 mt-1">
+                Cuenta regresiva en días
+              </span>
+            </div>
+          </div>
+
+          <!-- Botón Agendar Fecha (.ics día completo) -->
+          <div>
+            <button id="btn-agendar-fecha"
+              type="button"
+              class="btn-carmesi-oro rounded-full px-7 py-3.5 text-xs sm:text-sm font-ceremonial font-bold tracking-[0.16em] uppercase inline-flex items-center gap-2.5 cursor-pointer">
+              <span>📅</span>
+              <span>Agendar Fecha</span>
+            </button>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- Separador Animado entre Secciones -->
+      <div class="divisor-gala py-1">
+        <span class="text-oro-400 text-xs">✧</span>
+        <span class="text-oro-300 text-lg inline-block estrella-giratoria">✦</span>
+        <span class="text-oro-400 text-xs">✧</span>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- TARJETA 4: UBICACIÓN DEL FESTEJO Y CIERRE CEREMONIAL              -->
+      <!-- ================================================================= -->
+      <article class="tarjeta-cristal-guindo rounded-3xl p-2.5 sm:p-4 revelar">
+        <div class="marco-interior-gala rounded-2xl px-5 py-9 sm:px-10 sm:py-12 text-center">
+
+          <!-- Ícono SVG Animado de Pin de Ubicación Dorado Latiendo y Rodeado de Estrellas -->
+          <div class="mx-auto w-24 h-24 mb-3 flex items-center justify-center">
+            <svg viewBox="0 0 64 64" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="pinOroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFF3C4"/>
+                  <stop offset="50%" stop-color="#F7DF94"/>
+                  <stop offset="100%" stop-color="#B08A22"/>
+                </linearGradient>
+              </defs>
+              <!-- Onda expansiva en la base -->
+              <ellipse cx="32" cy="52" rx="12" ry="4.5" fill="none" stroke="#F7DF94" stroke-width="1.6" class="onda-pin-animada"/>
+              <ellipse cx="32" cy="52" rx="7" ry="2.5" fill="rgba(247, 223, 148, 0.35)"/>
+
+              <!-- Estrellitas alrededor del pin -->
+              <g fill="#FFF3C4">
+                <path d="M12 18 L13.5 21.5 L17 23 L13.5 24.5 L12 28 L10.5 24.5 L7 23 L10.5 21.5 Z"/>
+                <path d="M52 14 L53.2 17 L56.2 18.2 L53.2 19.4 L52 22.4 L50.8 19.4 L47.8 18.2 L50.8 17 Z"/>
+                <circle cx="50" cy="36" r="1.8"/>
+                <circle cx="14" cy="38" r="1.6"/>
+              </g>
+
+              <!-- Pin dorado latiendo -->
+              <g class="pin-latiendo">
+                <path d="M32 10 C22.6 10 15 17.6 15 27 C15 39.2 32 52 32 52 C32 52 49 39.2 49 27 C49 17.6 41.4 10 32 10 Z"
+                      fill="url(#pinOroGrad)"
+                      stroke="#4A0717"
+                      stroke-width="1.6"/>
+                <circle cx="32" cy="26.5" r="6.5" fill="#6E0D25" stroke="#FFF3C4" stroke-width="1.4"/>
+              </g>
+            </svg>
+          </div>
+
+          <p class="font-gala text-lg sm:text-2xl font-bold tracking-wider uppercase texto-oro-brillante mb-2">
+            Ubicación del Festejo
+          </p>
+          <p class="font-editorial italic text-base sm:text-lg text-marfil-50 max-w-md mx-auto mb-7 leading-relaxed">
+            Será un privilegio contar con su grata compañía en la recepción social de este día inolvidable.
+          </p>
+
+          <!-- Botón Llamativo a Google Maps -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 max-w-lg mx-auto">
+            <a href="https://maps.app.goo.gl/MQ6YdW5yVt4EcwWx9"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-dorado-gala w-full sm:w-auto rounded-full px-8 py-4 font-ceremonial font-extrabold text-xs sm:text-sm tracking-[0.14em] uppercase inline-flex items-center justify-center gap-2.5">
+              <span>📍</span>
+              <span>Ver Ubicación en Google Maps</span>
+            </a>
+
+            <button id="btn-copiar-enlace-mapa"
+              type="button"
+              class="w-full sm:w-auto rounded-full px-5 py-3.5 text-xs sm:text-sm font-semibold text-oro-200 bg-guindo-950/85 hover:bg-guindo-800 border border-oro-400/55 transition inline-flex items-center justify-center gap-2 cursor-pointer">
+              <span>📋</span>
+              <span>Copiar Enlace</span>
+            </button>
+          </div>
+
+          <div class="divisor-gala my-9">
+            <span class="text-oro-300 text-base inline-block estrella-giratoria">❖</span>
+          </div>
+
+          <!-- Pie de Página Ceremonial -->
+          <footer class="text-center">
+            <p class="font-editorial italic text-base sm:text-lg text-marfil-50 mb-2">
+              “Su presencia hará de esta celebración un recuerdo eterno.”
+            </p>
+            <p class="font-caligrafia text-4xl sm:text-5xl texto-oro-brillante">
+              ¡Muchas Gracias!
+            </p>
+            <p class="font-ceremonial text-[11px] tracking-[0.24em] uppercase text-marfil-200 mt-2">
+              Adal Fernando Quispe Lipa · Lunes 21 de Diciembre 2026
+            </p>
+          </footer>
+
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- NOTIFICACIÓN TOAST VISUAL                                             -->
+  <!-- ===================================================================== -->
+  <div id="toast-notificacion"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[80] pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+    <div class="rounded-full px-6 py-3 bg-guindo-950/95 text-oro-200 border border-oro-400 shadow-[0_10px_30px_rgba(0,0,0,0.75)] text-xs sm:text-sm font-medium flex items-center gap-2 whitespace-nowrap">
+      <span class="text-oro-300">✦</span>
+      <span id="toast-texto">Acción realizada</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT DE ANIMACIONES, ESTRELLAS, AUDIO MP3 E INTERACCIÓN         -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* -------------------------------------------------------------------
+       * 1. NOTIFICACIONES Y PORTAPAPELES
+       * ------------------------------------------------------------------- */
+      const toastEl = document.getElementById('toast-notificacion');
+      const toastTextoEl = document.getElementById('toast-texto');
+      let toastTimer = null;
+
+      function mostrarNotificacion(mensaje) {
+        toastTextoEl.textContent = mensaje;
+        toastEl.classList.remove('opacity-0', 'translate-y-4');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+          toastEl.classList.add('opacity-0', 'translate-y-4');
+        }, 3200);
+      }
+
+      function copiarTextoSeguro(texto, mensajeExito) {
+        try {
+          const area = document.createElement('textarea');
+          area.value = texto;
+          area.style.position = 'fixed';
+          area.style.left = '-9999px';
+          document.body.appendChild(area);
+          area.select();
+          document.execCommand('copy');
+          document.body.removeChild(area);
+          mostrarNotificacion(mensajeExito);
+        } catch (err) {
+          mostrarNotificacion('No se pudo copiar el enlace.');
+        }
+      }
+
+      /* -------------------------------------------------------------------
+       * 2. REPRODUCTOR DE ARCHIVO MP3 ("musica.mp3") Y EFECTO DE LANZAMIENTO
+       * ------------------------------------------------------------------- */
+      let audioCtx = null;
+      const bgMusic = document.getElementById('bg-music');
+      const btnMusica = document.getElementById('btn-musica');
+      const iconoMusica = document.getElementById('icono-musica');
+      const textoMusica = document.getElementById('texto-musica');
+
+      const btnMusicaFlotante = document.getElementById('btn-musica-flotante');
+      const iconoFlotanteNota = document.getElementById('icono-flotante-nota');
+      const ecualizadorFlotante = document.getElementById('ecualizador-flotante');
+      const textoMusicaFlotante = document.getElementById('texto-musica-flotante');
+
+      let musicaActiva = false;
+
+      function obtenerAudioContext() {
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) audioCtx = new Ctx();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        return audioCtx;
+      }
+
+      function reproducirFanfarriaLanzamiento() {
+        try {
+          const ctx = obtenerAudioContext();
+          if (!ctx) return;
+          const ahora = ctx.currentTime;
+          const frecuencias = [523.25, 659.25, 783.99, 1046.50, 1318.51];
+          frecuencias.forEach((freq, i) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(freq, ahora + i * 0.07);
+
+            gain.gain.setValueAtTime(0.0001, ahora + i * 0.07);
+            gain.gain.exponentialRampToValueAtTime(0.09, ahora + i * 0.07 + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.0001, ahora + i * 0.07 + 1.0);
+
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(ahora + i * 0.07);
+            osc.stop(ahora + i * 0.07 + 1.05);
+          });
+        } catch (e) {}
+      }
+
+      function actualizarInterfazMusica(reproduciendo) {
+        musicaActiva = reproduciendo;
+        btnMusica.setAttribute('aria-pressed', String(reproduciendo));
+        btnMusicaFlotante.setAttribute('aria-pressed', String(reproduciendo));
+
+        if (reproduciendo) {
+          iconoMusica.textContent = '🎶';
+          textoMusica.textContent = 'Pausar';
+          btnMusica.classList.add('border-oro-300', 'bg-carmesi-600/80');
+
+          iconoFlotanteNota.textContent = '🎶';
+          ecualizadorFlotante.classList.remove('hidden');
+          ecualizadorFlotante.classList.add('inline-flex');
+          textoMusicaFlotante.textContent = 'Pausar';
+          btnMusicaFlotante.classList.add('ring-2', 'ring-oro-300/70');
+        } else {
+          iconoMusica.textContent = '🎵';
+          textoMusica.textContent = 'Música';
+          btnMusica.classList.remove('border-oro-300', 'bg-carmesi-600/80');
+
+          iconoFlotanteNota.textContent = '🎵';
+          ecualizadorFlotante.classList.add('hidden');
+          ecualizadorFlotante.classList.remove('inline-flex');
+          textoMusicaFlotante.textContent = 'Música';
+          btnMusicaFlotante.classList.remove('ring-2', 'ring-oro-300/70');
+        }
+      }
+
+      function iniciarMusicaMP3(silencioso = false) {
+        if (!bgMusic) return;
+        const promesa = bgMusic.play();
+        if (promesa !== undefined) {
+          promesa
+            .then(() => {
+              actualizarInterfazMusica(true);
+              if (!silencioso) mostrarNotificacion('Reproduciendo música 🎶');
+            })
+            .catch(() => {
+              actualizarInterfazMusica(false);
+              if (!silencioso) {
+                mostrarNotificacion('Coloca tu archivo "musica.flac" o "musica.mp3" en la carpeta');
+              }
+            });
+        }
+      }
+
+      function pausarMusicaMP3() {
+        if (!bgMusic) return;
+        bgMusic.pause();
+        actualizarInterfazMusica(false);
+        mostrarNotificacion('Música pausada');
+      }
+
+      function alternarMusicaMP3(e) {
+        if (e) e.stopPropagation();
+        if (musicaActiva && !bgMusic.paused) {
+          pausarMusicaMP3();
+        } else {
+          iniciarMusicaMP3(false);
+        }
+      }
+
+      btnMusica.addEventListener('click', alternarMusicaMP3);
+      btnMusicaFlotante.addEventListener('click', alternarMusicaMP3);
+
+      /* -------------------------------------------------------------------
+       * 3. CONFETI, ESTRELLAS, MINI BIRRETES Y DIPLOMAS EN EXPLOSIÓN
+       * ------------------------------------------------------------------- */
+      const canvasConfeti = document.getElementById('canvas-confeti');
+      const ctxConfeti = canvasConfeti.getContext('2d');
+      let particulasConfeti = [];
+      let animandoConfeti = false;
+
+      function redimensionarCanvasConfeti() {
+        canvasConfeti.width = window.innerWidth;
+        canvasConfeti.height = window.innerHeight;
+      }
+      redimensionarCanvasConfeti();
+      window.addEventListener('resize', redimensionarCanvasConfeti);
+
+      function dibujarEstrella4Puntas(ctx, x, y, radio) {
+        ctx.beginPath();
+        for (let i = 0; i < 8; i++) {
+          const r = i % 2 === 0 ? radio : radio * 0.34;
+          const ang = (i * Math.PI) / 4;
+          const px = x + Math.cos(ang) * r;
+          const py = y + Math.sin(ang) * r;
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      function dibujarMiniBirreteCanvas(ctx, tamano, colorTapa, colorOro) {
+        ctx.fillStyle = colorTapa;
+        ctx.strokeStyle = colorOro;
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.moveTo(0, -tamano * 0.65);
+        ctx.lineTo(tamano * 1.1, 0);
+        ctx.lineTo(0, tamano * 0.65);
+        ctx.lineTo(-tamano * 1.1, 0);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // Borla dorada
+        ctx.strokeStyle = colorOro;
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(tamano * 0.85, tamano * 0.6);
+        ctx.stroke();
+      }
+
+      function detonarExplosionFestiva(origenX, origenY, cantidadBase = 140) {
+        const paleta = ['#F7DF94', '#D4AF37', '#FFF3C4', '#D92B4B', '#B81D3A', '#FFF9F2'];
+
+        for (let i = 0; i < cantidadBase; i++) {
+          const angulo = Math.random() * Math.PI * 2;
+          const velocidad = 3.5 + Math.random() * 14;
+          const randTipo = Math.random();
+          let tipo = 'confeti';
+          if (randTipo > 0.72) tipo = 'birrete';
+          else if (randTipo > 0.35) tipo = 'estrella';
+
+          particulasConfeti.push({
+            x: origenX,
+            y: origenY,
+            vx: Math.cos(angulo) * velocidad,
+            vy: Math.sin(angulo) * velocidad - 6,
+            tamano: tipo === 'birrete' ? 7 + Math.random() * 5 : 4.5 + Math.random() * 6,
+            color: paleta[Math.floor(Math.random() * paleta.length)],
+            rotacion: Math.random() * 360,
+            velRotacion: (Math.random() - 0.5) * 14,
+            tipo: tipo,
+            vida: 1,
+            decaimiento: 0.007 + Math.random() * 0.007
+          });
+        }
+
+        // Objetos DOM flotantes (diplomas, birretes y estrellas brillantes)
+        const simbolos = ['🎓', '📜', '✨', '⭐', '🎓', '✦'];
+        for (let j = 0; j < 22; j++) {
+          const el = document.createElement('span');
+          el.className = 'objeto-estallido text-base sm:text-xl drop-shadow-[0_0_8px_rgba(247,223,148,0.85)]';
+          el.textContent = simbolos[j % simbolos.length];
+          el.style.left = origenX + 'px';
+          el.style.top = origenY + 'px';
+          const ang = (Math.PI * 2 * j) / 22 + (Math.random() - 0.5) * 0.3;
+          const dist = 95 + Math.random() * 190;
+          el.style.setProperty('--tx', Math.cos(ang) * dist + 'px');
+          el.style.setProperty('--ty', (Math.sin(ang) * dist - 80) + 'px');
+          el.style.setProperty('--rot', ((Math.random() - 0.5) * 360) + 'deg');
+          document.body.appendChild(el);
+          setTimeout(() => el.remove(), 1300);
+        }
+
+        if (!animandoConfeti) {
+          animandoConfeti = true;
+          bucleConfeti();
+        }
+      }
+
+      function bucleConfeti() {
+        ctxConfeti.clearRect(0, 0, canvasConfeti.width, canvasConfeti.height);
+
+        for (let i = particulasConfeti.length - 1; i >= 0; i--) {
+          const p = particulasConfeti[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.22;
+          p.vx *= 0.985;
+          p.rotacion += p.velRotacion;
+          p.vida -= p.decaimiento;
+
+          if (p.vida <= 0) {
+            particulasConfeti.splice(i, 1);
+            continue;
+          }
+
+          ctxConfeti.save();
+          ctxConfeti.globalAlpha = Math.max(0, p.vida);
+          ctxConfeti.translate(p.x, p.y);
+          ctxConfeti.rotate((p.rotacion * Math.PI) / 180);
+
+          if (p.tipo === 'birrete') {
+            dibujarMiniBirreteCanvas(ctxConfeti, p.tamano, '#8F1331', '#F7DF94');
+          } else if (p.tipo === 'estrella') {
+            ctxConfeti.fillStyle = p.color;
+            dibujarEstrella4Puntas(ctxConfeti, 0, 0, p.tamano * 1.25);
+          } else {
+            ctxConfeti.fillStyle = p.color;
+            ctxConfeti.fillRect(-p.tamano / 2, -p.tamano / 3, p.tamano, p.tamano * 0.6);
+          }
+          ctxConfeti.restore();
+        }
+
+        if (particulasConfeti.length > 0) {
+          requestAnimationFrame(bucleConfeti);
+        } else {
+          animandoConfeti = false;
+        }
+      }
+
+      /* -------------------------------------------------------------------
+       * 4. LLUVIA MULTICAPA DE ESTRELLAS DORADAS, RUBÍ Y POLVO ASCENDENTE
+       * ------------------------------------------------------------------- */
+      const canvasEstrellas = document.getElementById('canvas-estrellas');
+      const ctxEstrellas = canvasEstrellas.getContext('2d');
+      let estrellasCayendo = [];
+      let polvoDoradoAscendente = [];
+      let estrellasFugaces = [];
+
+      function inicializarEstrellas() {
+        canvasEstrellas.width = window.innerWidth;
+        canvasEstrellas.height = window.innerHeight;
+        const area = canvasEstrellas.width * canvasEstrellas.height;
+        const totalEstrellas = Math.min(115, Math.max(45, Math.floor(area / 10500)));
+        const totalPolvo = Math.min(45, Math.max(20, Math.floor(area / 26000)));
+
+        estrellasCayendo = [];
+        polvoDoradoAscendente = [];
+
+        for (let i = 0; i < totalEstrellas; i++) {
+          estrellasCayendo.push(crearEstrellaCayendo(true));
+        }
+        for (let j = 0; j < totalPolvo; j++) {
+          polvoDoradoAscendente.push(crearPolvoAscendente(true));
+        }
+      }
+
+      function crearEstrellaCayendo(aleatorioY) {
+        const capa = Math.random(); // Paralaje: 0 = lejana lenta, 1 = cercana brillante
+        const colores = [
+          'rgba(247, 223, 148, ', // Oro brillante
+          'rgba(212, 175, 55, ',  // Oro metálico
+          'rgba(255, 243, 196, ', // Destello champagne
+          'rgba(217, 43, 75, '    // Rubí carmesí luminoso
+        ];
+        return {
+          x: Math.random() * canvasEstrellas.width,
+          y: aleatorioY ? Math.random() * canvasEstrellas.height : -18,
+          radio: 1.3 + capa * 3.1,
+          velocidadY: 0.35 + capa * 1.15,
+          velocidadX: (Math.random() - 0.5) * 0.35,
+          faseTitileo: Math.random() * Math.PI * 2,
+          velocidadTitileo: 0.025 + Math.random() * 0.045,
+          colorBase: colores[Math.floor(Math.random() * colores.length)],
+          esDestello4Puntas: Math.random() > 0.42
+        };
+      }
+
+      function crearPolvoAscendente(aleatorioY) {
+        return {
+          x: Math.random() * canvasEstrellas.width,
+          y: aleatorioY ? Math.random() * canvasEstrellas.height : canvasEstrellas.height + 10,
+          radio: 0.8 + Math.random() * 1.6,
+          vy: -(0.25 + Math.random() * 0.55),
+          vx: (Math.random() - 0.5) * 0.25,
+          fase: Math.random() * Math.PI * 2
+        };
+      }
+
+      function crearEstrellaFugaz() {
+        estrellasFugaces.push({
+          x: Math.random() * canvasEstrellas.width * 0.8,
+          y: Math.random() * canvasEstrellas.height * 0.35,
+          vx: 6 + Math.random() * 4.5,
+          vy: 3.2 + Math.random() * 2.5,
+          longitud: 65 + Math.random() * 55,
+          opacidad: 0.92
+        });
+      }
+
+      function animarEstrellas() {
+        ctxEstrellas.clearRect(0, 0, canvasEstrellas.width, canvasEstrellas.height);
+
+        // Polvo dorado ascendente suave
+        for (let p = 0; p < polvoDoradoAscendente.length; p++) {
+          const d = polvoDoradoAscendente[p];
+          d.y += d.vy;
+          d.x += d.vx + Math.sin(d.fase) * 0.15;
+          d.fase += 0.02;
+
+          if (d.y < -12) {
+            polvoDoradoAscendente[p] = crearPolvoAscendente(false);
+            continue;
+          }
+          const alphaPolvo = 0.25 + ((Math.sin(d.fase) + 1) / 2) * 0.5;
+          ctxEstrellas.fillStyle = `rgba(255, 243, 196, ${alphaPolvo.toFixed(2)})`;
+          ctxEstrellas.beginPath();
+          ctxEstrellas.arc(d.x, d.y, d.radio, 0, Math.PI * 2);
+          ctxEstrellas.fill();
+        }
+
+        // Lluvia multicapa de estrellas doradas y rubí
+        for (let i = 0; i < estrellasCayendo.length; i++) {
+          const e = estrellasCayendo[i];
+          e.y += e.velocidadY;
+          e.x += e.velocidadX;
+          e.faseTitileo += e.velocidadTitileo;
+
+          if (e.y > canvasEstrellas.height + 18) {
+            estrellasCayendo[i] = crearEstrellaCayendo(false);
+            continue;
+          }
+          if (e.x < -18) e.x = canvasEstrellas.width + 12;
+          if (e.x > canvasEstrellas.width + 18) e.x = -12;
+
+          const alpha = 0.28 + ((Math.sin(e.faseTitileo) + 1) / 2) * 0.68;
+          ctxEstrellas.save();
+          ctxEstrellas.fillStyle = e.colorBase + alpha.toFixed(2) + ')';
+
+          if (e.esDestello4Puntas) {
+            dibujarEstrella4Puntas(ctxEstrellas, e.x, e.y, e.radio * 1.55);
+          } else {
+            ctxEstrellas.beginPath();
+            ctxEstrellas.arc(e.x, e.y, e.radio, 0, Math.PI * 2);
+            ctxEstrellas.fill();
+          }
+          ctxEstrellas.restore();
+        }
+
+        // Estrellas fugaces ocasionales con estela luminosa
+        if (Math.random() < 0.009 && estrellasFugaces.length < 2) {
+          crearEstrellaFugaz();
+        }
+
+        for (let j = estrellasFugaces.length - 1; j >= 0; j--) {
+          const f = estrellasFugaces[j];
+          f.x += f.vx;
+          f.y += f.vy;
+          f.opacidad -= 0.015;
+
+          if (f.opacidad <= 0) {
+            estrellasFugaces.splice(j, 1);
+            continue;
+          }
+
+          const grad = ctxEstrellas.createLinearGradient(
+            f.x,
+            f.y,
+            f.x - f.vx * (f.longitud / 6),
+            f.y - f.vy * (f.longitud / 6)
+          );
+          grad.addColorStop(0, `rgba(255, 243, 196, ${f.opacidad})`);
+          grad.addColorStop(0.5, `rgba(212, 175, 55, ${f.opacidad * 0.6})`);
+          grad.addColorStop(1, 'rgba(212, 175, 55, 0)');
+
+          ctxEstrellas.save();
+          ctxEstrellas.strokeStyle = grad;
+          ctxEstrellas.lineWidth = 2.2;
+          ctxEstrellas.lineCap = 'round';
+          ctxEstrellas.beginPath();
+          ctxEstrellas.moveTo(f.x, f.y);
+          ctxEstrellas.lineTo(f.x - f.vx * (f.longitud / 6), f.y - f.vy * (f.longitud / 6));
+          ctxEstrellas.stroke();
+          ctxEstrellas.restore();
+        }
+
+        requestAnimationFrame(animarEstrellas);
+      }
+
+      inicializarEstrellas();
+      window.addEventListener('resize', inicializarEstrellas);
+
+      /* -------------------------------------------------------------------
+       * 5. INTERACCIÓN TÁCTIL / CLIC: BROTAN ESTRELLAS DORADAS AL TOCAR
+       * ------------------------------------------------------------------- */
+      document.addEventListener('pointerdown', (e) => {
+        // Evitar duplicar si se hace clic directo en el birrete de portada
+        if (e.target.closest('#contenedor-birrete')) return;
+
+        const destellos = ['✦', '✨', '★', '✧'];
+        for (let k = 0; k < 7; k++) {
+          const chispa = document.createElement('span');
+          chispa.className = 'objeto-estallido text-oro-300 text-xs sm:text-base drop-shadow-[0_0_6px_rgba(247,223,148,0.9)]';
+          chispa.textContent = destellos[k % destellos.length];
+          chispa.style.left = e.clientX + 'px';
+          chispa.style.top = e.clientY + 'px';
+          const ang = (Math.PI * 2 * k) / 7 + Math.random() * 0.4;
+          const radio = 28 + Math.random() * 48;
+          chispa.style.setProperty('--tx', Math.cos(ang) * radio + 'px');
+          chispa.style.setProperty('--ty', (Math.sin(ang) * radio - 25) + 'px');
+          chispa.style.setProperty('--rot', ((Math.random() - 0.5) * 180) + 'deg');
+          document.body.appendChild(chispa);
+          setTimeout(() => chispa.remove(), 1250);
+        }
+      });
+
+      /* -------------------------------------------------------------------
+       * 6. LANZAMIENTO DE BIRRETE Y CONTROLES SUPERIORES
+       * ------------------------------------------------------------------- */
+      const pantallaBienvenida = document.getElementById('pantalla-bienvenida');
+      const contenidoPortada = document.getElementById('contenido-portada');
+      const contenedorBirrete = document.getElementById('contenedor-birrete');
+      const birreteElemento = document.getElementById('birrete-elemento');
+      const btnLanzarBirrete = document.getElementById('btn-lanzar-birrete');
+      const btnRepetirLanzamiento = document.getElementById('btn-repetir-lanzamiento');
+      const btnLanzarEstrellas = document.getElementById('btn-lanzar-estrellas');
+      const invitacionPrincipal = document.getElementById('invitacion-principal');
+
+      let lanzamientoEnCurso = false;
+
+      function ejecutarLanzamientoBirrete() {
+        if (lanzamientoEnCurso) return;
+        lanzamientoEnCurso = true;
+
+        const objetivoBirrete = birreteElemento || contenedorBirrete;
+        const rect = objetivoBirrete
+          ? objetivoBirrete.getBoundingClientRect()
+          : { left: window.innerWidth / 2, top: window.innerHeight / 2, width: 0, height: 0 };
+        const centroX = rect.left + rect.width / 2;
+        const centroY = rect.top + rect.height / 2;
+
+        reproducirFanfarriaLanzamiento();
+        iniciarMusicaMP3(true);
+        if (birreteElemento) {
+          birreteElemento.classList.remove('birrete-flotando');
+          birreteElemento.classList.add('birrete-lanzado');
+        }
+        detonarExplosionFestiva(centroX, centroY, 155);
+
+        setTimeout(() => {
+          contenidoPortada.style.opacity = '0';
+          contenidoPortada.style.transform = 'translateY(-18px)';
+        }, 420);
+
+        setTimeout(() => {
+          pantallaBienvenida.style.opacity = '0';
+          pantallaBienvenida.style.pointerEvents = 'none';
+
+          invitacionPrincipal.classList.remove('opacity-0', 'pointer-events-none');
+          invitacionPrincipal.classList.add('opacity-100');
+          window.scrollTo({ top: 0, behavior: 'instant' });
+          activarObservadorScroll();
+        }, 1050);
+
+        setTimeout(() => {
+          pantallaBienvenida.style.display = 'none';
+          lanzamientoEnCurso = false;
+        }, 1950);
+      }
+
+      function reiniciarPortada() {
+        if (lanzamientoEnCurso) return;
+
+        if (birreteElemento) {
+          birreteElemento.classList.remove('birrete-lanzado');
+          birreteElemento.classList.add('birrete-flotando');
+        }
+        contenidoPortada.style.opacity = '1';
+        contenidoPortada.style.transform = 'translateY(0)';
+
+        invitacionPrincipal.classList.remove('opacity-100');
+        invitacionPrincipal.classList.add('opacity-0', 'pointer-events-none');
+
+        pantallaBienvenida.style.display = 'flex';
+        void pantallaBienvenida.offsetWidth;
+        pantallaBienvenida.style.opacity = '1';
+        pantallaBienvenida.style.pointerEvents = 'auto';
+      }
+
+      contenedorBirrete.addEventListener('click', ejecutarLanzamientoBirrete);
+      contenedorBirrete.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          ejecutarLanzamientoBirrete();
+        }
+      });
+      btnLanzarBirrete.addEventListener('click', ejecutarLanzamientoBirrete);
+      btnRepetirLanzamiento.addEventListener('click', reiniciarPortada);
+
+      // Botón superior "Lanzar estrellas ✨"
+      btnLanzarEstrellas.addEventListener('click', (e) => {
+        e.stopPropagation();
+        reproducirFanfarriaLanzamiento();
+        detonarExplosionFestiva(window.innerWidth * 0.5, window.innerHeight * 0.35, 135);
+      });
+
+      /* -------------------------------------------------------------------
+       * 7. REVELACIÓN ESCALONADA AL HACER SCROLL
+       * ------------------------------------------------------------------- */
+      function activarObservadorScroll() {
+        const elementos = document.querySelectorAll('.revelar');
+        const observador = new IntersectionObserver(
+          (entradas) => {
+            entradas.forEach((entrada) => {
+              if (entrada.isIntersecting) {
+                entrada.target.classList.add('visible');
+                observador.unobserve(entrada.target);
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+        elementos.forEach((el) => observador.observe(el));
+      }
+
+      /* -------------------------------------------------------------------
+       * 8. CONTADOR ÚNICAMENTE EN DÍAS RESTANTES Y ARCHIVO .ICS DÍA COMPLETO
+       * ------------------------------------------------------------------- */
+      function actualizarContadorDias() {
+        const textoDiasEl = document.getElementById('texto-dias-restantes');
+        const hoy = new Date();
+        const inicioHoy = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate());
+        const fechaEvento = new Date(2026, 11, 21); // 21 de diciembre de 2026
+
+        const msPorDia = 1000 * 60 * 60 * 24;
+        const dias = Math.round((fechaEvento - inicioHoy) / msPorDia);
+
+        if (dias > 1) {
+          textoDiasEl.textContent = `Faltan ${dias} días para el gran festejo`;
+        } else if (dias === 1) {
+          textoDiasEl.textContent = '¡Falta 1 día para el gran festejo!';
+        } else if (dias === 0) {
+          textoDiasEl.textContent = '¡Hoy es el gran festejo!';
+        } else {
+          textoDiasEl.textContent = '¡Gran festejo celebrado!';
+        }
+      }
+      actualizarContadorDias();
+
+      document.getElementById('btn-agendar-fecha').addEventListener('click', () => {
+        const contenidoICS = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Graduacion Licenciatura Adal Fernando//ES',
+          'BEGIN:VEVENT',
+          'UID:graduacion-licenciatura-adal-20261221@invitacion.bo',
+          'DTSTAMP:20261212T120000Z',
+          'DTSTART;VALUE=DATE:20261221',
+          'DTEND;VALUE=DATE:20261222',
+          'SUMMARY:Graduación de Licenciatura — Adal Fernando Quispe Lipa',
+          'DESCRIPTION:Celebración por la obtención del grado de Licenciatura de Adal Fernando Quispe Lipa.',
+          'LOCATION:https://maps.app.goo.gl/MQ6YdW5yVt4EcwWx9',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        const blob = new Blob([contenidoICS], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Graduacion_Adal_Fernando_21_Diciembre.ics';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+
+        detonarExplosionFestiva(window.innerWidth / 2, window.innerHeight / 2, 70);
+        mostrarNotificacion('Fecha agendada en tu calendario (.ics)');
+      });
+
+      /* -------------------------------------------------------------------
+       * 9. COPIAR ENLACE DE UBICACIÓN
+       * ------------------------------------------------------------------- */
+      document.getElementById('btn-copiar-enlace-mapa').addEventListener('click', () => {
+        copiarTextoSeguro(
+          'https://maps.app.goo.gl/MQ6YdW5yVt4EcwWx9',
+          'Enlace de Google Maps copiado'
+        );
+      });
+
+      /* -------------------------------------------------------------------
+       * 10. ARRANCAR ANIMACIÓN PRINCIPAL AL CARGAR VENTANA
+       * ------------------------------------------------------------------- */
+      window.onload = function () {
+        animarEstrellas();
+      };
+    })();
+  </script>
+</body>
+</html>
